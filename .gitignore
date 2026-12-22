@@ -29,3 +29,9 @@ Thumbs.db
 
 # Temporary work
 scratch/
+
+
+# Claude Code personal settings
+CLAUDE.md
+.claude/settings.local.json
+knowledge_base/
